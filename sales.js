@@ -109,6 +109,12 @@ const categories = [
         image: "IMG/PumpkinLatte.webp",
       },
       {
+        id: "gingerbread-latte",
+        name: "Лате імбирний пряник",
+        price: 120,
+        image: "IMG/GingerbreadLatte.jpg",
+      },
+      {
         id: "mochaccino",
         name: "Мокочіно",
         price: 110,
@@ -141,6 +147,18 @@ const categories = [
         name: "Горіхове какао",
         price: 110,
         image: "IMG/HazelnutCocoa.webp",
+      },
+      {
+        id: "halva-cocoa",
+        name: "Какао з халвою",
+        price: 120,
+        image: "IMG/HalvaCocoa.jpg",
+      },
+      {
+        id: "peanut-cappuccino",
+        name: "Арахісовий капучино",
+        price: 100,
+        image: "IMG/PeanutCappuccino.jpg",
       },
       {
         id: "hot-chocolate-small",
