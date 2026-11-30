@@ -724,6 +724,7 @@ function escapeHtml(value) {
 
 const EMPLOYEE_DISCOUNTS = {
   cold: 0.5,
+  sandwiches: 0.4,
   "pumpkin-latte": 0.5,
   mochaccino: 0.5,
   "hazelnut-cocoa": 0.5,
