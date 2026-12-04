@@ -102,14 +102,33 @@ body::before {
   background-size: 1px 22px;
 }
 
+html.is-winter-season body::after {
+  content: "";
+  position: fixed;
+  inset: clamp(240px, 28vh, 320px) 0 0;
+  z-index: 0;
+  pointer-events: none;
+  background: url("./assets/winter-side-decor.png?v=20261204-1") center / 100% 100% no-repeat;
+}
+
 .platform-loader {
   position: fixed;
   inset: 0;
   z-index: 100;
+  isolation: isolate;
   display: grid;
   place-items: center;
   background: var(--color-page);
   transition: opacity 300ms ease, visibility 300ms ease;
+}
+
+html.is-winter-season .platform-loader::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: url("./assets/winter-side-decor.png?v=20261204-1") center / 100% 100% no-repeat;
 }
 
 .platform-loader.is-hidden {
@@ -120,6 +139,7 @@ body::before {
 
 .loader-content {
   position: relative;
+  z-index: 1;
   display: grid;
   place-items: center;
   width: min(920px, 92vw);
@@ -2861,6 +2881,11 @@ body.is-stats-viewer .stats-sticky .app-menu .app-view {
 }
 
 @media (max-width: 640px) {
+  html.is-winter-season body::after,
+  html.is-winter-season .platform-loader::before {
+    display: none;
+  }
+
   :root {
     --mobile-browser-guard: 110px;
   }
@@ -3762,6 +3787,13 @@ body.is-stats-viewer .stats-sticky .app-menu .app-view {
   .confirm-button,
   .cancel-order-button {
     min-height: 48px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1180px) and (orientation: portrait) {
+  html.is-winter-season body::after,
+  html.is-winter-season .platform-loader::before {
+    background-image: url("./assets/winter-side-decor-tablet.png?v=20261204-1");
   }
 }
 

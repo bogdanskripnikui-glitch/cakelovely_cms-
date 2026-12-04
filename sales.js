@@ -1,3 +1,9 @@
+const winterMonth = new Date().getMonth();
+document.documentElement.classList.toggle(
+  "is-winter-season",
+  winterMonth === 11 || winterMonth === 0 || winterMonth === 1,
+);
+
 const categories = [
   {
     id: "cold",
