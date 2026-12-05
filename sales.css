@@ -102,15 +102,6 @@ body::before {
   background-size: 1px 22px;
 }
 
-html.is-winter-season body::after {
-  content: "";
-  position: fixed;
-  inset: clamp(240px, 28vh, 320px) 0 0;
-  z-index: 0;
-  pointer-events: none;
-  background: url("./assets/winter-side-decor.png?v=20261205-2") top center / 100% auto no-repeat;
-}
-
 .platform-loader {
   position: fixed;
   inset: 0;
@@ -424,13 +415,19 @@ html.is-winter-season .platform-loader::before {
   background: transparent;
 }
 
-.sales-sticky::after,
-.sales-sticky.is-scrolled::after,
-.stats-sticky::after,
-.stats-sticky.is-scrolled::after {
-  content: none;
-  display: none;
-  opacity: 0;
+html.is-winter-season .sales-sticky::after,
+html.is-winter-season .stats-sticky::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: url("./assets/winter-side-decor.png?v=20261205-3") top center / 100% auto no-repeat;
+}
+
+html.is-winter-season .sales-sticky.is-scrolled::after,
+html.is-winter-season .stats-sticky.is-scrolled::after {
+  opacity: 1;
 }
 
 .app-header,
@@ -2885,7 +2882,8 @@ body.is-stats-viewer .stats-sticky .app-menu .app-view {
 }
 
 @media (max-width: 640px) {
-  html.is-winter-season body::after,
+  html.is-winter-season .sales-sticky::after,
+  html.is-winter-season .stats-sticky::after,
   html.is-winter-season .platform-loader::before {
     display: none;
   }
@@ -3795,9 +3793,10 @@ body.is-stats-viewer .stats-sticky .app-menu .app-view {
 }
 
 @media (min-width: 641px) and (max-width: 1180px) and (orientation: portrait) {
-  html.is-winter-season body::after,
+  html.is-winter-season .sales-sticky::after,
+  html.is-winter-season .stats-sticky::after,
   html.is-winter-season .platform-loader::before {
-    background-image: url("./assets/winter-side-decor-tablet.png?v=20261205-2");
+    background-image: url("./assets/winter-side-decor-tablet.png?v=20261205-3");
   }
 }
 
