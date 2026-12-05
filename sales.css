@@ -419,10 +419,11 @@ html.is-winter-season .sales-sticky::after,
 html.is-winter-season .stats-sticky::after {
   content: "";
   position: absolute;
-  inset: 0;
+  inset: 0 0 auto;
+  height: 100vh;
   z-index: 2;
   pointer-events: none;
-  background: url("./assets/winter-side-decor.png?v=20261205-3") top center / 100% auto no-repeat;
+  background: url("./assets/winter-side-decor.png?v=20261205-4") top center / 100% auto no-repeat;
 }
 
 html.is-winter-season .sales-sticky.is-scrolled::after,
@@ -3796,7 +3797,7 @@ body.is-stats-viewer .stats-sticky .app-menu .app-view {
   html.is-winter-season .sales-sticky::after,
   html.is-winter-season .stats-sticky::after,
   html.is-winter-season .platform-loader::before {
-    background-image: url("./assets/winter-side-decor-tablet.png?v=20261205-3");
+    background-image: url("./assets/winter-side-decor-tablet.png?v=20261205-4");
   }
 }
 
